@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Weather app</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header-section container">
+      <img
+        src="assets/images/logo.svg"
+        alt="weather now logo"
+        class="header-logo"
+      />
+
+      <div class="header-unit-button-container">
+        <button class="header-unit-button">
+          <img src="assets/images/icon-units.svg" alt="icon units" />
+          <p>Units</p>
+          <img
+            src="assets/images/icon-dropdown.svg"
+            alt="icon dropdown"
+            class="dropdown"
+          />
+        </button>
+      </div>
+      <div class="unit-container unit-hidden">
+        <button class="switch-multiple-units">Switch to Imperial</button>
+        <ul class="unit-list">
+          <li>Temperature</li>
+          <li class="list-item">
+            <label for="celsius">Celsius(20°)</label>
+            <input
+              type="radio"
+              id="celsius"
+              name="temperature"
+              value="celcius"
+              checked
+            />
+          </li>
+          <li class="list-item">
+            <label for="fahrenheit">Fahrenheit(°F)</label>
+            <input
+              type="radio"
+              id="fahrenheit"
+              name="temperature"
+              value="fahrenheit"
+            />
+          </li>
+        </ul>
+        <ul class="unit-list">
+          <li>Wind speed</li>
+          <li class="list-item">
+            <label for="km/h">km/h</label>
+            <input
+              type="radio"
+              id="km/h"
+              name="windspeed"
+              value="km/h"
+              checked
+            />
+          </li>
+          <li class="list-item">
+            <label for="mph">mph</label>
+            <input type="radio" id="mph" name="windspeed" value="mph" />
+          </li>
+        </ul>
+        <ul class="unit-list">
+          <li>Precipitation</li>
+          <li class="list-item">
+            <label for="millimeter">Millimeter(mm)</label>
+            <input
+              type="radio"
+              id="millimeter"
+              name="precipitation"
+              value="millimeter"
+              checked
+            />
+          </li>
+          <li class="list-item">
+            <label for="inches">inches(in)</label>
+            <input
+              type="radio"
+              id="inches"
+              name="precipitation"
+              value="inches"
+            />
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="top-container">
+        <label class="top-heading" for="SearchTxt"
+          >How's the sky looking today?</label
+        >
+        <form class="form-container" name="location">
+          <div class="input-container">
+            <img src="assets/images/icon-search.svg" alt="icon search" />
+            <input
+              type="search"
+              id="SearchTxt"
+              placeholder="Search the Place"
+              class="search-input"
+              autocomplete="off"
+            />
+          </div>
+          <div class="location-list-container"></div>
+          <button class="search-btn">Search</button>
+        </form>
+      </section>
+
+      <section class="weather-container container">
+        <div class="weather-grid-container">
+          <div class="weather-location-container weather-box">
+            <p>Discover the weather near you.</p>
+          </div>
+          <div class="weather-detail-container">
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+          </div>
+          <div class="daily-forecast-container">
+            <p class="daily-forecast-heading">Daily forecast</p>
+
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+            <div class="weather-box"></div>
+          </div>
+          <div class="weather-hourly-container weather-box"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+
+    <script type="module" src="./assets/src/script.js"></script>
+  </body>
+</html>
